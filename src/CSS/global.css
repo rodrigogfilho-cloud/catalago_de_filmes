@@ -1,6 +1,9 @@
 @import url(./design-system.css);
 @import url(./reset.css);
 
+
+
+
 .header{
     padding: 20px;
     background: var(--color-primary);
@@ -24,4 +27,19 @@
 .header p{
     font-size: var(--fs-base);
     margin-top: 5px;
+}
+
+.filmes-marvel{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.tabela-filmes-marvel{
+    width: 80%;
+    padding: 20px;
+    border: 5px solid red;
+   
 }
