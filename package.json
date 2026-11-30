@@ -1,14 +1,15 @@
 {
-  "name": "filmes",
+  "name": "catalago_de_filmes",
   "version": "1.0.0",
-  "description": "Catálogo de Filmes",
+  "description": "Projeto com um catálogo de filmes Marvel, utilizado tabelas com HTML semâmtico",
   "keywords": [
+    "tabelas",
+    "html",
+    "css",
+    "html-semântico",
+    "acessibilidade",
     "filmes",
-    "catalogo",
-    "catálogo",
-    "cinema",
-    "movie",
-    "filme"
+    "catalogos"
   ],
   "homepage": "https://github.com/rodrigogfilho-cloud/catalago_de_filmes#readme",
   "bugs": {
@@ -22,6 +23,9 @@
   "author": "Rodrigo Godoy",
   "type": "commonjs",
   "main": "index.html",
+  "directories": {
+    "doc": "doc"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }
