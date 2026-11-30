@@ -12,7 +12,10 @@
     --color-bg:#d4d4d4;
 
     /* Tamanho das fontes */
-    --size-font-: 1.4rem
+    --fs-sm: 1.4rem;     
+    --fs-base: 1.6rem;   
+    --fs-md: 2.0rem;     
+    --fs-lg: 2.8rem;     
 
     
 
