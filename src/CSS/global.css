@@ -6,6 +6,7 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-color: var(--color-bg);
 }
 
 .header{
@@ -42,8 +43,9 @@ body{
 }
 
 .tabela-filmes-marvel{
-    width: 95%;
+    width: 100%;
     padding: 20px;
+    border-radius: 20px;
    
 }
 
@@ -62,7 +64,21 @@ body{
 }
 
 .tabela-filmes-marvel thead th {
-    background-color: var(--color-header-table);
+    background-color: var(--bg-color-header-table);
     color: var(--color-text-header-table);
     font-size: var(--fs-base);
+}
+
+.tabela-filmes-marvel tbody td{
+    background-color: var(--bg-color-body-table);
+    color: var(--color-text-body-table);
+
+}
+
+.cartaz{
+    border-radius: 20px;
+}
+
+.trailer{
+    border-radius: 20px;
 }
