@@ -1,22 +1,75 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto com um catálogo de filmes Marvel, utilizado tabelas com HTML semâmtico">
     <title>Catálogo de Filmes</title>
+    <link rel="stylesheet" href="./src/CSS/global.css">
 </head>
+
 <body>
     <header class="header">
         <h1>Catálogo de Filmes</h1>
+        <hr>
         <p>Histórias que atravessam gerações, reunidas em um só lugar</p>
     </header>
 
-    <table>
-        <th>
-
-        </th>
-    </table>
+    <main>
+        <table>
+            <caption>Filmes Marvel</caption>
+            <thead>
+                <tr>
+                    <th scope="col">CARTAZ</th>
+                    <th scope="col">TÍTULO</th>
+                    <th scope="col">TRAILER</th>
+                    <th scope="col">AUTORES</th>
+                    <th scope="col">SINOPSE</th>
+                    <th scope="col">DATA DE LANÇ</th>
+                    <th scope="col">TRANSCRIÇÃO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="./src/img/cartaz-vingadores.jpg" alt="Cartaz do Filme: Os Vingadores: The Avengers "
+                            height="auto" width="200px"></td>
+                    <td>Os Vingadores : The Avengers</td>
+                    <td><iframe width="420" height="255" src="https://www.youtube.com/embed/KeNEGtsCWEk?si=ZFjORlFwFf4Zh08X"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td>Robert Downey Jr. ;
+                        Chris Evans;
+                        Mark Ruffalo;
+                        Chris Hemsworth;
+                        Scarlett Johansson;
+                        Jeremy Renner;
+                        Tom Hiddleston;
+                        Samuel L. Jackson;
+                        Clark Gregg;
+                        Cobie Smulders;
+                        Stellan Skarsgård;
+                        Gwyneth Paltrow;
+                        Paul Bettany;
+                        Lou Ferrigno;
+                        Alexis Denisof;
+                        Damion Poitier;
+                        Stan Lee</td>
+                    <td>Quando Loki, o irmão traiçoeiro de Thor, ameaça subjugar a humanidade usando o poder cósmico do
+                        Tesseract, Nick Fury, diretor da agência S.H.I.E.L.D., ativa uma iniciativa de emergência. Homem de
+                        Ferro, Capitão América, Thor, Hulk, Viúva Negra e Gavião Arqueiro precisam superar suas diferenças e
+                        aprender a lutar como uma equipe para salvar Nova York — e o mundo — de uma invasão alienígena.</td>
+                    <td>27/04/2012</td>
+                    <td><audio src="./src/audio/sinopse-vingadores.mp3" controls  class="audio" >
+                        <source src="./src/audio/sinopse-vingadores.mp3" type="audio/mp3">  
+                    </audio></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
 
 
 </body>
+
 </html>
