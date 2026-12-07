@@ -124,8 +124,8 @@ body{
 
 .tabela-dooms-day caption{
     padding: 20px;
-    color: var(--color-text-body-table);
-    font-size: var(--fs-lg);
+    font-size: var(--fs-xlg);
+    color: var(--bg-color-header-table-dooms);
 }
 
 .tabela-dooms-day th, 
