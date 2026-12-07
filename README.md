@@ -47,4 +47,4 @@ Você pode rodar este projeto na sua máquina em poucos passos:
 1. **Clone o repositório:**
    Abra o terminal e execute o comando abaixo:
    ```bash
-   git clone https://github.com/rodrigogfilho-cloud/catalago_de_filmes.git(https://github.com/rodrigogfilho-cloud/catalago_de_filmes.git)
+   git clone https://github.com/rodrigogfilho-cloud/catalago_de_filmes.git
