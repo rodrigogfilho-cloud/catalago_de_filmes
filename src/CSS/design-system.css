@@ -17,7 +17,8 @@
     --fs-sm: 1.4rem;     
     --fs-base: 1.6rem;   
     --fs-md: 2.0rem;     
-    --fs-lg: 2.8rem;  
+    --fs-lg: 2.8rem; 
+    --fs-xlg: 4.6
     
     /* Fonte padrão */
     
@@ -33,6 +34,8 @@
     /* Transição */
 
     --transition-normal: 0.3s ease
+
+
     
 
 }
