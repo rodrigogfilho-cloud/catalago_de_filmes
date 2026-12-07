@@ -25,6 +25,14 @@
 
     /* Lançamento */
 
+    /* Cores Dooms */
+
+    --bg-color-header-table-dooms: #094e0c;
+    --bg-color-body-table-dooms: #51704d;
+
+    /* Transição */
+
+    --transition-normal: 0.3s ease
     
 
 }
